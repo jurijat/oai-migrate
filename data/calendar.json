@@ -1,6 +1,6 @@
 {
   "source": "https://zoom-lfx.platform.linuxfoundation.org/meetings/openapi",
-  "window": { "from": "2026-11-01", "until": "2027-07-01" },
+  "window": { "from": "2026-12-01", "until": "2027-08-01" },
   "project": {
     "id": "a0941000002wBykAAE",
     "slug": "openapi",
@@ -38,13 +38,6 @@
       "recurrence": "Weekly meeting on Monday every 1 week(s)"
     },
     {
-      "id": "96383545001",
-      "title": "OpenAPI Initiative Outreach Committee meeting (weekly)",
-      "project": "openapi",
-      "url": null,
-      "recurrence": null
-    },
-    {
       "id": "97492805360",
       "title": "Industry Standards SIG Meeting [bw]",
       "project": "oai-industry-standards-sig",
@@ -74,90 +67,6 @@
     }
   ],
   "occurrences": [
-    {
-      "meeting": "95736535430",
-      "start": "2026-11-02T17:00:00Z",
-      "end": "2026-11-02T17:30:00Z",
-      "participants": 2
-    },
-    {
-      "meeting": "99628896838",
-      "start": "2026-11-03T16:00:00Z",
-      "end": "2026-11-03T17:00:00Z",
-      "participants": 5
-    },
-    {
-      "meeting": "92028872923",
-      "start": "2026-11-05T17:00:00Z",
-      "end": "2026-11-05T18:00:00Z",
-      "participants": 11
-    },
-    {
-      "meeting": "95736535430",
-      "start": "2026-11-09T17:00:00Z",
-      "end": "2026-11-09T17:30:00Z",
-      "participants": 4
-    },
-    {
-      "meeting": "96383545001",
-      "start": "2026-11-09T17:00:00Z",
-      "end": "2026-11-09T17:30:00Z",
-      "participants": 1
-    },
-    {
-      "meeting": "96886360767",
-      "start": "2026-11-11T17:00:00Z",
-      "end": "2026-11-11T18:00:00Z",
-      "participants": 6
-    },
-    {
-      "meeting": "92028872923",
-      "start": "2026-11-12T17:00:00Z",
-      "end": "2026-11-12T18:00:00Z",
-      "participants": 10
-    },
-    {
-      "meeting": "95736535430",
-      "start": "2026-11-16T17:00:00Z",
-      "end": "2026-11-16T17:30:00Z",
-      "participants": 2
-    },
-    {
-      "meeting": "99628896838",
-      "start": "2026-11-17T16:00:00Z",
-      "end": "2026-11-17T17:00:00Z",
-      "participants": 3
-    },
-    {
-      "meeting": "92028872923",
-      "start": "2026-11-19T17:00:00Z",
-      "end": "2026-11-19T18:00:00Z",
-      "participants": 8
-    },
-    {
-      "meeting": "95736535430",
-      "start": "2026-11-23T17:00:00Z",
-      "end": "2026-11-23T17:30:00Z",
-      "participants": 2
-    },
-    {
-      "meeting": "96886360767",
-      "start": "2026-11-25T17:00:00Z",
-      "end": "2026-11-25T18:00:00Z",
-      "participants": 5
-    },
-    {
-      "meeting": "92028872923",
-      "start": "2026-11-26T17:00:00Z",
-      "end": "2026-11-26T18:00:00Z",
-      "participants": 4
-    },
-    {
-      "meeting": "95736535430",
-      "start": "2026-11-30T17:00:00Z",
-      "end": "2026-11-30T17:30:00Z",
-      "participants": 2
-    },
     {
       "meeting": "99628896838",
       "start": "2026-12-01T16:00:00Z",
@@ -721,6 +630,90 @@
       "start": "2027-06-29T15:00:00Z",
       "end": "2027-06-29T16:00:00Z",
       "participants": 8
+    },
+    {
+      "meeting": "92028872923",
+      "start": "2027-07-01T16:00:00Z",
+      "end": "2027-07-01T17:00:00Z",
+      "participants": 23
+    },
+    {
+      "meeting": "95736535430",
+      "start": "2027-07-05T16:00:00Z",
+      "end": "2027-07-05T16:30:00Z",
+      "participants": 19
+    },
+    {
+      "meeting": "96886360767",
+      "start": "2027-07-07T16:00:00Z",
+      "end": "2027-07-07T17:00:00Z",
+      "participants": 18
+    },
+    {
+      "meeting": "92028872923",
+      "start": "2027-07-08T16:00:00Z",
+      "end": "2027-07-08T17:00:00Z",
+      "participants": 23
+    },
+    {
+      "meeting": "95736535430",
+      "start": "2027-07-12T16:00:00Z",
+      "end": "2027-07-12T16:30:00Z",
+      "participants": 19
+    },
+    {
+      "meeting": "99628896838",
+      "start": "2027-07-13T15:00:00Z",
+      "end": "2027-07-13T16:00:00Z",
+      "participants": 8
+    },
+    {
+      "meeting": "92028872923",
+      "start": "2027-07-15T16:00:00Z",
+      "end": "2027-07-15T17:00:00Z",
+      "participants": 23
+    },
+    {
+      "meeting": "95736535430",
+      "start": "2027-07-19T16:00:00Z",
+      "end": "2027-07-19T16:30:00Z",
+      "participants": 19
+    },
+    {
+      "meeting": "96886360767",
+      "start": "2027-07-21T16:00:00Z",
+      "end": "2027-07-21T17:00:00Z",
+      "participants": 18
+    },
+    {
+      "meeting": "92028872923",
+      "start": "2027-07-22T16:00:00Z",
+      "end": "2027-07-22T17:00:00Z",
+      "participants": 23
+    },
+    {
+      "meeting": "97492805360",
+      "start": "2027-07-23T17:30:00Z",
+      "end": "2027-07-23T18:30:00Z",
+      "participants": 39
+    },
+    {
+      "meeting": "95736535430",
+      "start": "2027-07-26T16:00:00Z",
+      "end": "2027-07-26T16:30:00Z",
+      "participants": 19
+    },
+    {
+      "meeting": "99628896838",
+      "start": "2027-07-27T15:00:00Z",
+      "end": "2027-07-27T16:00:00Z",
+      "participants": 8
+    },
+    {
+      "meeting": "92028872923",
+      "start": "2027-07-29T16:00:00Z",
+      "end": "2027-07-29T17:00:00Z",
+      "participants": 23
     }
   ]
 }
